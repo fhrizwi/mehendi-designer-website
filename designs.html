@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Mehendi Designs - Golden Mehendi Designer</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="designs.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="name">
+            <img src="/images/logo (1).png" alt="">
+            <h1>Mehendi Designer</h1>
+            <div class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+
+        <div class="nav" id="navMenu">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="designs.html" class="active">Designs</a>
+            <a href="about.html">About</a>
+            <a href="testimonials.html">Testimonials</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+    </header>
+
+    <!-- Designs Section -->
+    <main class="designs-container">
+        <!-- Section Header -->
+        <div class="designs-header">
+            <h1>Our Mehendi Designs</h1>
+            <p>From elegant bridal patterns to festive mehendi, explore our stunning collection of beautiful creations</p>
+        </div>
+
+        <!-- Categories / Filters -->
+        <div class="designs-filter">
+            <button class="filter-btn active" data-filter="all">All Designs</button>
+            <button class="filter-btn" data-filter="bridal">Bridal Mehendi</button>
+            <button class="filter-btn" data-filter="engagement">Engagement Mehendi</button>
+            <button class="filter-btn" data-filter="festival">Festival Mehendi</button>
+            <button class="filter-btn" data-filter="arabic">Arabic / Indo-Arabic</button>
+            <button class="filter-btn" data-filter="simple">Simple / Casual</button>
+        </div>
+
+        <!-- Designs Grid -->
+        <div class="designs-grid">
+            <!-- Bridal Mehendi Designs -->
+            <div class="design-item bridal" data-category="bridal">
+                <div class="design-image">
+                    <img src="/images/mehendi-designs/m-1.jpg" alt="Bridal Full Hand Design">
+                    <div class="design-overlay">
+                        <div class="design-info">
+                            <h3>Bridal Full Hand</h3>
+                            <span class="design-tag traditional">Traditional</span>
+                        </div>
+                        <button class="view-btn" onclick="openLightbox('/images/mehendi-designs/m-1.jpg', 'Bridal Full Hand Design', 'Traditional')">View</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="design-item bridal" data-category="bridal">
+                <div class="design-image">
+                    <img src="/images/mehendi-designs/m-2.webp" alt="Bridal Intricate Pattern">
+                    <div class="design-overlay">
+                        <div class="design-info">
+                            <h3>Bridal Intricate Pattern</h3>
+                            <span class="design-tag traditional">Traditional</span>
+                        </div>
+                        <button class="view-btn" onclick="openLightbox('/images/mehendi-designs/m-2.webp', 'Bridal Intricate Pattern', 'Traditional')">View</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="design-item bridal" data-category="bridal">
+                <div class="design-image">
+                    <img src="/images/mehendi-designs/m-3.webp" alt="Royal Bridal Design">
+                    <div class="design-overlay">
+                        <div class="design-info">
+                            <h3>Royal Bridal Design</h3>
+                            <span class="design-tag traditional">Traditional</span>
+                        </div>
+                        <button class="view-btn" onclick="openLightbox('/images/mehendi-designs/m-3.webp', 'Royal Bridal Design', 'Traditional')">View</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="design-item bridal" data-category="bridal">
+                <div class="design-image">
+                    <img src="/images/mehendi-designs/m-4.webp" alt="Bridal Traditional Art">
+                    <div class="design-overlay">
+                        <div class="design-info">
+                            <h3>Bridal Traditional Art</h3>
+                            <span class="design-tag traditional">Traditional</span>
+                        </div>
+                        <button class="view-btn" onclick="openLightbox('/images/mehendi-designs/m-4.webp', 'Bridal Traditional Art', 'Traditional')">View</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="design-item bridal" data-category="bridal">
+                <div class="design-image">
+                    <img src="/images/mehendi-designs/m-15.jpg" alt="Bridal Intricate Artwork">
+                    <div class="design-overlay">
+                        <div class="design-info">
+                            <h3>Bridal Intricate Artwork</h3>
+                            <span class="design-tag traditional">Traditional</span>
+                        </div>
+                        <button class="view-btn" onclick="openLightbox('/images/mehendi-designs/m-15.jpg', 'Bridal Intricate Artwork', 'Traditional')">View</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Engagement Mehendi Designs -->
+            <div class="design-item engagement" data-category="engagement">
+                <div class="design-image">
+                    <img src="/images/mehendi-designs/m-8.jpg" alt="Engagement Romantic Design">
+                    <div class="design-overlay">
+                        <div class="design-info">
+                            <h3>Engagement Romantic</h3>
+                            <span class="design-tag modern">Modern</span>
+                        </div>
+                        <button class="view-btn" onclick="openLightbox('/images/mehendi-designs/m-8.jpg', 'Engagement Romantic Design', 'Modern')">View</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="design-item engagement" data-category="engagement">
+                <div class="design-image">
+                    <img src="/images/mehendi-designs/m-9.jpg" alt="Engagement Beautiful Pattern">
+                    <div class="design-overlay">
+                        <div class="design-info">
+                            <h3>Engagement Beautiful</h3>
+                            <span class="design-tag modern">Modern</span>
+                        </div>
+                        <button class="view-btn" onclick="openLightbox('/images/mehendi-designs/m-9.jpg', 'Engagement Beautiful Pattern', 'Modern')">View</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="design-item engagement" data-category="engagement">
+                <div class="design-image">
+                    <img src="/images/mehendi-designs/m-10.jpg" alt="Engagement Elegant Art">
+                    <div class="design-overlay">
+                        <div class="design-info">
+                            <h3>Engagement Elegant</h3>
+                            <span class="design-tag modern">Modern</span>
+                        </div>
+                        <button class="view-btn" onclick="openLightbox('/images/mehendi-designs/m-10.jpg', 'Engagement Elegant Art', 'Modern')">View</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="design-item engagement" data-category="engagement">
+                <div class="design-image">
+                    <img src="/images/mehendi-designs/m-17.jpg" alt="Engagement Special Occasion">
+                    <div class="design-overlay">
+                        <div class="design-info">
+                            <h3>Engagement Special</h3>
+                            <span class="design-tag modern">Modern</span>
+                        </div>
+                        <button class="view-btn" onclick="openLightbox('/images/mehendi-designs/m-17.jpg', 'Engagement Special Occasion', 'Modern')">View</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Festival Mehendi Designs -->
+            <div class="design-item festival" data-category="festival">
+                <div class="design-image">
+                    <img src="/images/mehendi-designs/m-5.webp" alt="Festival Celebratory Design">
+                    <div class="design-overlay">
+                        <div class="design-info">
+                            <h3>Festival Celebratory</h3>
+                            <span class="design-tag traditional">Traditional</span>
+                        </div>
+                        <button class="view-btn" onclick="openLightbox('/images/mehendi-designs/m-5.webp', 'Festival Celebratory Design', 'Traditional')">View</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="design-item festival" data-category="festival">
+                <div class="design-image">
+                    <img src="/images/mehendi-designs/m-6.jpg" alt="Festival Traditional Pattern">
+                    <div class="design-overlay">
+                        <div class="design-info">
+                            <h3>Festival Traditional</h3>
+                            <span class="design-tag traditional">Traditional</span>
+                        </div>
+                        <button class="view-btn" onclick="openLightbox('/images/mehendi-designs/m-6.jpg', 'Festival Traditional Pattern', 'Traditional')">View</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="design-item festival" data-category="festival">
+                <div class="design-image">
+                    <img src="/images/mehendi-designs/m-7.jpg" alt="Festival Celebration Design">
+                    <div class="design-overlay">
+                        <div class="design-info">
+                            <h3>Festival Celebration</h3>
+                            <span class="design-tag traditional">Traditional</span>
+                        </div>
+                        <button class="view-btn" onclick="openLightbox('/images/mehendi-designs/m-7.jpg', 'Festival Celebration Design', 'Traditional')">View</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="design-item festival" data-category="festival">
+                <div class="design-image">
+                    <img src="/images/mehendi-designs/m-16.jpg" alt="Festival Traditional Art">
+                    <div class="design-overlay">
+                        <div class="design-info">
+                            <h3>Festival Traditional Art</h3>
+                            <span class="design-tag traditional">Traditional</span>
+                        </div>
+                        <button class="view-btn" onclick="openLightbox('/images/mehendi-designs/m-16.jpg', 'Festival Traditional Art', 'Traditional')">View</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Arabic / Indo-Arabic Designs -->
+            <div class="design-item arabic" data-category="arabic">
+                <div class="design-image">
+                    <img src="/images/mehendi-designs/m-1.jpg" alt="Arabic Flowing Design">
+                    <div class="design-overlay">
+                        <div class="design-info">
+                            <h3>Arabic Flowing</h3>
+                            <span class="design-tag modern">Modern</span>
+                        </div>
+                        <button class="view-btn" onclick="openLightbox('/images/mehendi-designs/m-1.jpg', 'Arabic Flowing Design', 'Modern')">View</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="design-item arabic" data-category="arabic">
+                <div class="design-image">
+                    <img src="/images/mehendi-designs/m-2.webp" alt="Indo-Arabic Fusion">
+                    <div class="design-overlay">
+                        <div class="design-info">
+                            <h3>Indo-Arabic Fusion</h3>
+                            <span class="design-tag modern">Modern</span>
+                        </div>
+                        <button class="view-btn" onclick="openLightbox('/images/mehendi-designs/m-2.webp', 'Indo-Arabic Fusion', 'Modern')">View</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="design-item arabic" data-category="arabic">
+                <div class="design-image">
+                    <img src="/images/mehendi-designs/m-3.webp" alt="Arabic Elegant Pattern">
+                    <div class="design-overlay">
+                        <div class="design-info">
+                            <h3>Arabic Elegant</h3>
+                            <span class="design-tag modern">Modern</span>
+                        </div>
+                        <button class="view-btn" onclick="openLightbox('/images/mehendi-designs/m-3.webp', 'Arabic Elegant Pattern', 'Modern')">View</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Simple / Casual Designs -->
+            <div class="design-item simple" data-category="simple">
+                <div class="design-image">
+                    <img src="/images/mehendi-designs/m-11.jpg" alt="Simple Clean Design">
+                    <div class="design-overlay">
+                        <div class="design-info">
+                            <h3>Simple Clean</h3>
+                            <span class="design-tag casual">Casual</span>
+                        </div>
+                        <button class="view-btn" onclick="openLightbox('/images/mehendi-designs/m-11.jpg', 'Simple Clean Design', 'Casual')">View</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="design-item simple" data-category="simple">
+                <div class="design-image">
+                    <img src="/images/mehendi-designs/m-12.jpg" alt="Simple Minimalist Pattern">
+                    <div class="design-overlay">
+                        <div class="design-info">
+                            <h3>Simple Minimalist</h3>
+                            <span class="design-tag casual">Casual</span>
+                        </div>
+                        <button class="view-btn" onclick="openLightbox('/images/mehendi-designs/m-12.jpg', 'Simple Minimalist Pattern', 'Casual')">View</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="design-item simple" data-category="simple">
+                <div class="design-image">
+                    <img src="/images/mehendi-designs/m-13.jpg" alt="Simple Daily Wear">
+                    <div class="design-overlay">
+                        <div class="design-info">
+                            <h3>Simple Daily Wear</h3>
+                            <span class="design-tag casual">Casual</span>
+                        </div>
+                        <button class="view-btn" onclick="openLightbox('/images/mehendi-designs/m-13.jpg', 'Simple Daily Wear', 'Casual')">View</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="design-item simple" data-category="simple">
+                <div class="design-image">
+                    <img src="/images/mehendi-designs/m-14.jpg" alt="Simple Casual Elegant">
+                    <div class="design-overlay">
+                        <div class="design-info">
+                            <h3>Simple Casual Elegant</h3>
+                            <span class="design-tag casual">Casual</span>
+                        </div>
+                        <button class="view-btn" onclick="openLightbox('/images/mehendi-designs/m-14.jpg', 'Simple Casual Elegant', 'Casual')">View</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="design-item simple" data-category="simple">
+                <div class="design-image">
+                    <img src="/images/mehendi-designs/m-18.jpg" alt="Simple Beautiful Pattern">
+                    <div class="design-overlay">
+                        <div class="design-info">
+                            <h3>Simple Beautiful</h3>
+                            <span class="design-tag casual">Casual</span>
+                        </div>
+                        <button class="view-btn" onclick="openLightbox('/images/mehendi-designs/m-18.jpg', 'Simple Beautiful Pattern', 'Casual')">View</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- View More Button -->
+        <div class="view-more-section">
+            <a href="contact.html" class="view-more-btn">See More Designs & Book Now</a>
+        </div>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-content">
+            <span class="close-lightbox" onclick="closeLightbox()">&times;</span>
+            <img id="lightbox-image" src="" alt="">
+            <div class="lightbox-info">
+                <h3 id="lightbox-title"></h3>
+                <span id="lightbox-tag" class="design-tag"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-term">
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="terms-of-service.html">Terms of Service</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="footer-links">
+            <a href="#"><img src="/images/facebook.png" alt="Facebook"></a>
+            <a href="#"><img src="/images/instagram.png" alt="Instagram"></a>
+            <a href="#"><img src="/images/twitter.png" alt="Twitter"></a>
+            <a href="#"><img src="/images/youtube.png" alt="Youtube"></a>
+            <a href="#"><img src="/images/linkedin.png" alt="LinkedIn"></a>
+        </div>
+        <p class="footer-copyright">&copy; 2025 Golden Mehendi Designer. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function toggleMobileMenu() {
+            const navMenu = document.getElementById('navMenu');
+            const mobileToggle = document.querySelector('.mobile-menu-toggle');
+            
+            navMenu.classList.toggle('active');
+            mobileToggle.classList.toggle('active');
+        }
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                const navMenu = document.getElementById('navMenu');
+                const mobileToggle = document.querySelector('.mobile-menu-toggle');
+                
+                navMenu.classList.remove('active');
+                mobileToggle.classList.remove('active');
+            });
+        });
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', (e) => {
+            const navMenu = document.getElementById('navMenu');
+            const mobileToggle = document.querySelector('.mobile-menu-toggle');
+            const header = document.querySelector('header');
+            
+            if (!header.contains(e.target) && navMenu.classList.contains('active')) {
+                navMenu.classList.remove('active');
+                mobileToggle.classList.remove('active');
+            }
+        });
+
+        // Designs Filter Functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const designItems = document.querySelectorAll('.design-item');
+            
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Remove active class from all buttons
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    // Add active class to clicked button
+                    this.classList.add('active');
+                    
+                    const filter = this.getAttribute('data-filter');
+                    
+                    designItems.forEach(item => {
+                        if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                            item.style.display = 'block';
+                            item.style.animation = 'fadeIn 0.5s ease-in-out';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+
+        // Lightbox Functionality
+        function openLightbox(imageSrc, title, tag) {
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImage = document.getElementById('lightbox-image');
+            const lightboxTitle = document.getElementById('lightbox-title');
+            const lightboxTag = document.getElementById('lightbox-tag');
+            
+            lightboxImage.src = imageSrc;
+            lightboxImage.alt = title;
+            lightboxTitle.textContent = title;
+            lightboxTag.textContent = tag;
+            lightboxTag.className = 'design-tag ' + tag.toLowerCase();
+            
+            lightbox.style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            const lightbox = document.getElementById('lightbox');
+            lightbox.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close lightbox when clicking outside the image
+        document.getElementById('lightbox').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeLightbox();
+            }
+        });
+
+        // Close lightbox with Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeLightbox();
+            }
+        });
+    </script>
+</body>
+
+</html>

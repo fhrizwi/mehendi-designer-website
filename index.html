@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Mehendi Designer</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="name">
+            <img src="/images/logo (1).png" alt="">
+            <h1>Mehendi Designer</h1>
+            <div class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+
+        <div class="nav" id="navMenu">
+            <a href="index.html" class="active">Home</a>
+            <a href="services.html">Services</a>
+            <a href="designs.html">Designs</a>
+            <a href="about.html">About</a>
+            <a href="testimonials.html">Testimonials</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+    </header>
+    
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1>Beautiful Mehendi Designs for Every Occasion</h1>
+            <p>Professional mehendi artistry with traditional and modern designs</p>
+            <a href="contact.html" class="cta-button">Book Now</a>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <div class="container">
+            <h2>Our Mehendi Gallery</h2>
+            <p>Explore our beautiful collection of mehendi designs</p>
+            
+            <!-- Category Filter -->
+            <div class="gallery-filter">
+                <button class="filter-btn active" data-filter="all">All Designs</button>
+                <button class="filter-btn" data-filter="bridal">Bridal Mehendi</button>
+                <button class="filter-btn" data-filter="festival">Festival Mehendi</button>
+                <button class="filter-btn" data-filter="engagement">Engagement Mehendi</button>
+                <button class="filter-btn" data-filter="simple">Simple Mehendi</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid">
+                <!-- Bridal Mehendi -->
+                <div class="gallery-item bridal" data-category="bridal">
+                    <div class="gallery-image">
+                        <img src="/images/mehendi-designs/m-1.jpg" alt="Bridal Mehendi Design 1">
+                        <div class="gallery-overlay">
+                            <h3>Bridal Mehendi</h3>
+                            <p>Intricate traditional design</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item bridal" data-category="bridal">
+                    <div class="gallery-image">
+                        <img src="/images/mehendi-designs/m-2.webp" alt="Bridal Mehendi Design 2">
+                        <div class="gallery-overlay">
+                            <h3>Bridal Mehendi</h3>
+                            <p>Elegant bridal pattern</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item bridal" data-category="bridal">
+                    <div class="gallery-image">
+                        <img src="/images/mehendi-designs/m-3.webp" alt="Bridal Mehendi Design 3">
+                        <div class="gallery-overlay">
+                            <h3>Bridal Mehendi</h3>
+                            <p>Royal bridal design</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item bridal" data-category="bridal">
+                    <div class="gallery-image">
+                        <img src="/images/mehendi-designs/m-4.webp" alt="Bridal Mehendi Design 4">
+                        <div class="gallery-overlay">
+                            <h3>Bridal Mehendi</h3>
+                            <p>Traditional bridal art</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Festival Mehendi -->
+                <div class="gallery-item festival" data-category="festival">
+                    <div class="gallery-image">
+                        <img src="/images/mehendi-designs/m-5.webp" alt="Festival Mehendi Design 1">
+                        <div class="gallery-overlay">
+                            <h3>Festival Mehendi</h3>
+                            <p>Celebratory design</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item festival" data-category="festival">
+                    <div class="gallery-image">
+                        <img src="/images/mehendi-designs/m-6.jpg" alt="Festival Mehendi Design 2">
+                        <div class="gallery-overlay">
+                            <h3>Festival Mehendi</h3>
+                            <p>Traditional festival pattern</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item festival" data-category="festival">
+                    <div class="gallery-image">
+                        <img src="/images/mehendi-designs/m-7.jpg" alt="Festival Mehendi Design 3">
+                        <div class="gallery-overlay">
+                            <h3>Festival Mehendi</h3>
+                            <p>Festive celebration design</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Engagement Mehendi -->
+                <div class="gallery-item engagement" data-category="engagement">
+                    <div class="gallery-image">
+                        <img src="/images/mehendi-designs/m-8.jpg" alt="Engagement Mehendi Design 1">
+                        <div class="gallery-overlay">
+                            <h3>Engagement Mehendi</h3>
+                            <p>Romantic engagement design</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item engagement" data-category="engagement">
+                    <div class="gallery-image">
+                        <img src="/images/mehendi-designs/m-9.jpg" alt="Engagement Mehendi Design 2">
+                        <div class="gallery-overlay">
+                            <h3>Engagement Mehendi</h3>
+                            <p>Beautiful engagement pattern</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item engagement" data-category="engagement">
+                    <div class="gallery-image">
+                        <img src="/images/mehendi-designs/m-10.jpg" alt="Engagement Mehendi Design 3">
+                        <div class="gallery-overlay">
+                            <h3>Engagement Mehendi</h3>
+                            <p>Elegant engagement art</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Simple Mehendi -->
+                <div class="gallery-item simple" data-category="simple">
+                    <div class="gallery-image">
+                        <img src="/images/mehendi-designs/m-11.jpg" alt="Simple Mehendi Design 1">
+                        <div class="gallery-overlay">
+                            <h3>Simple Mehendi</h3>
+                            <p>Clean and elegant design</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item simple" data-category="simple">
+                    <div class="gallery-image">
+                        <img src="/images/mehendi-designs/m-12.jpg" alt="Simple Mehendi Design 2">
+                        <div class="gallery-overlay">
+                            <h3>Simple Mehendi</h3>
+                            <p>Minimalist pattern</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item simple" data-category="simple">
+                    <div class="gallery-image">
+                        <img src="/images/mehendi-designs/m-13.jpg" alt="Simple Mehendi Design 3">
+                        <div class="gallery-overlay">
+                            <h3>Simple Mehendi</h3>
+                            <p>Daily wear design</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item simple" data-category="simple">
+                    <div class="gallery-image">
+                        <img src="/images/mehendi-designs/m-14.jpg" alt="Simple Mehendi Design 4">
+                        <div class="gallery-overlay">
+                            <h3>Simple Mehendi</h3>
+                            <p>Casual elegant pattern</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Additional Mixed Designs -->
+                <div class="gallery-item bridal" data-category="bridal">
+                    <div class="gallery-image">
+                        <img src="/images/mehendi-designs/m-15.jpg" alt="Bridal Mehendi Design 5">
+                        <div class="gallery-overlay">
+                            <h3>Bridal Mehendi</h3>
+                            <p>Intricate bridal artwork</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item festival" data-category="festival">
+                    <div class="gallery-image">
+                        <img src="/images/mehendi-designs/m-16.jpg" alt="Festival Mehendi Design 4">
+                        <div class="gallery-overlay">
+                            <h3>Festival Mehendi</h3>
+                            <p>Traditional festival art</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item engagement" data-category="engagement">
+                    <div class="gallery-image">
+                        <img src="/images/mehendi-designs/m-17.jpg" alt="Engagement Mehendi Design 4">
+                        <div class="gallery-overlay">
+                            <h3>Engagement Mehendi</h3>
+                            <p>Special occasion design</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item simple" data-category="simple">
+                    <div class="gallery-image">
+                        <img src="/images/mehendi-designs/m-18.jpg" alt="Simple Mehendi Design 5">
+                        <div class="gallery-overlay">
+                            <h3>Simple Mehendi</h3>
+                            <p>Beautiful simple pattern</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services & Pricing Section -->
+    <section class="services-pricing-section">
+        <div class="container">
+            <h2>Services & Pricing</h2>
+            <p>Choose the perfect mehendi service for your special occasion</p>
+            
+            <div class="pricing-cards">
+                <div class="pricing-card">
+                    <div class="card-header">
+                        <h3>Bridal Mehendi</h3>
+                        <div class="price">₹3,500</div>
+                    </div>
+                    <div class="card-content">
+                        <ul>
+                            <li>Full hands & feet design</li>
+                            <li>Intricate traditional patterns</li>
+                            <li>Premium henna quality</li>
+                            <li>3-4 hours session</li>
+                            <li>Touch-up included</li>
+                        </ul>
+                        <a href="contact.html" class="book-btn">Book Now</a>
+                    </div>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="card-header">
+                        <h3>Party Mehendi</h3>
+                        <div class="price">₹1,200</div>
+                        <div class="popular-badge">Most Popular</div>
+                    </div>
+                    <div class="card-content">
+                        <ul>
+                            <li>Hands design only</li>
+                            <li>Modern & trendy patterns</li>
+                            <li>High-quality henna</li>
+                            <li>1-2 hours session</li>
+                            <li>Perfect for parties</li>
+                        </ul>
+                        <a href="contact.html" class="book-btn">Book Now</a>
+                    </div>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="card-header">
+                        <h3>Simple Mehendi</h3>
+                        <div class="price">₹500</div>
+                        <div class="per-hand">per hand</div>
+                    </div>
+                    <div class="card-content">
+                        <ul>
+                            <li>Basic hand design</li>
+                            <li>Simple patterns</li>
+                            <li>Good quality henna</li>
+                            <li>30-45 minutes session</li>
+                            <li>Perfect for daily wear</li>
+                        </ul>
+                        <a href="contact.html" class="book-btn">Book Now</a>
+                    </div>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="card-header">
+                        <h3>Festival Mehendi</h3>
+                        <div class="price">₹800</div>
+                    </div>
+                    <div class="card-content">
+                        <ul>
+                            <li>Festival-themed designs</li>
+                            <li>Traditional patterns</li>
+                            <li>Premium henna quality</li>
+                            <li>1 hour session</li>
+                            <li>Perfect for celebrations</li>
+                        </ul>
+                        <a href="contact.html" class="book-btn">Book Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pricing-note">
+                <p><strong>Note:</strong> All prices include henna and basic design. Additional charges may apply for complex designs or special requests.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-term">
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="terms-of-service.html">Terms of Service</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="testimonials.html">Testimonials</a>
+            <a href="services.html">Services</a>
+        </div>
+        <div class="footer-links">
+            <a href="#"><img src="/images/facebook.png" alt="Facebook"></a>
+            <a href="#"><img src="/images/instagram.png" alt="Instagram"></a>
+            <a href="#"><img src="/images/twitter.png" alt="Twitter"></a>
+            <a href="#"><img src="/images/youtube.png" alt="Youtube"></a>
+            <a href="#"><img src="/images/linkedin.png" alt="LinkedIn"></a>
+        </div>
+        <p class="footer-copyright">&copy; 2025 Golden Mehendi Designer. All rights reserved.</p>
+    </footer>
+
+<script>
+function toggleMobileMenu() {
+    const navMenu = document.getElementById('navMenu');
+    const mobileToggle = document.querySelector('.mobile-menu-toggle');
+    
+    navMenu.classList.toggle('active');
+    mobileToggle.classList.toggle('active');
+}
+
+// Close mobile menu when clicking on a link
+document.querySelectorAll('.nav a').forEach(link => {
+    link.addEventListener('click', () => {
+        const navMenu = document.getElementById('navMenu');
+        const mobileToggle = document.querySelector('.mobile-menu-toggle');
+        
+        navMenu.classList.remove('active');
+        mobileToggle.classList.remove('active');
+    });
+});
+
+// Close mobile menu when clicking outside
+document.addEventListener('click', (e) => {
+    const navMenu = document.getElementById('navMenu');
+    const mobileToggle = document.querySelector('.mobile-menu-toggle');
+    const header = document.querySelector('header');
+    
+    if (!header.contains(e.target) && navMenu.classList.contains('active')) {
+        navMenu.classList.remove('active');
+        mobileToggle.classList.remove('active');
+    }
+});
+
+// Gallery Filter Functionality
+document.addEventListener('DOMContentLoaded', function() {
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const galleryItems = document.querySelectorAll('.gallery-item');
+    
+    filterButtons.forEach(button => {
+        button.addEventListener('click', function() {
+            // Remove active class from all buttons
+            filterButtons.forEach(btn => btn.classList.remove('active'));
+            // Add active class to clicked button
+            this.classList.add('active');
+            
+            const filter = this.getAttribute('data-filter');
+            
+            galleryItems.forEach(item => {
+                if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                    item.style.display = 'block';
+                    item.style.animation = 'fadeIn 0.5s ease-in-out';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        });
+    });
+});
+</script>
+
+</body>
+
+</html>

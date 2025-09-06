@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Golden Mehendi Designer</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="about.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="name">
+            <img src="/images/logo (1).png" alt="">
+            <h1>Mehendi Designer</h1>
+            <div class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+
+        <div class="nav" id="navMenu">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="designs.html">Designs</a>
+            <a href="about.html" class="active">About</a>
+            <a href="testimonials.html">Testimonials</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <main class="about-container">
+        <div class="about-content">
+            <div class="about-text">
+                <h2>About Me</h2>
+                <p class="intro">
+                    Welcome to my world of beautiful mehendi artistry! I am a passionate and skilled mehendi designer 
+                    with years of experience in creating stunning henna designs that bring joy and beauty to special occasions.
+                </p>
+                
+                <div class="specialization">
+                    <h3>My Specializations</h3>
+                    <ul>
+                        <li><strong>Bridal Mehendi:</strong> Intricate and elaborate designs perfect for your special day</li>
+                        <li><strong>Arabic Mehendi:</strong> Flowing, elegant patterns with beautiful curves and motifs</li>
+                        <li><strong>Rajasthani Mehendi:</strong> Traditional designs with rich cultural heritage and detailed patterns</li>
+                        <li><strong>Simple Mehendi:</strong> Clean, minimalist designs for everyday occasions and casual events</li>
+                    </ul>
+                </div>
+
+                <div class="experience">
+                    <h3>Experience & Expertise</h3>
+                    <p>
+                        With over 5 years of experience in the art of mehendi, I have had the privilege of working 
+                        with hundreds of clients for various occasions including weddings, festivals, parties, and 
+                        special celebrations. My designs are known for their precision, creativity, and lasting beauty.
+                    </p>
+                </div>
+            </div>
+
+            <div class="about-image">
+                <div class="image-placeholder">
+                    <img src="/images/logo.avif" alt="Mehendi Designer at Work" class="designer-photo">
+                    <p class="image-caption">Creating beautiful mehendi designs with passion and precision</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="why-choose-me">
+            <h3>Why Choose Me?</h3>
+            <div class="features">
+                <div class="feature">
+                    <h4>🎨 Creative Designs</h4>
+                    <p>Unique and personalized designs tailored to your preferences</p>
+                </div>
+                <div class="feature">
+                    <h4>⏰ Punctual Service</h4>
+                    <p>Always on time and committed to delivering quality work</p>
+                </div>
+                <div class="feature">
+                    <h4>💎 Quality Materials</h4>
+                    <p>Using only the finest quality henna for long-lasting results</p>
+                </div>
+                <div class="feature">
+                    <h4>🌟 Professional Service</h4>
+                    <p>Clean, hygienic, and professional approach to every session</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-term">
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="terms-of-service.html">Terms of Service</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="footer-links">
+            <a href="#"><img src="/images/facebook.png" alt="Facebook"></a>
+            <a href="#"><img src="/images/instagram.png" alt="Instagram"></a>
+            <a href="#"><img src="/images/twitter.png" alt="Twitter"></a>
+            <a href="#"><img src="/images/youtube.png" alt="Youtube"></a>
+            <a href="#"><img src="/images/linkedin.png" alt="LinkedIn"></a>
+        </div>
+            <p class="footer-copyright">&copy; 2025 Golden Mehendi Designer. All rights reserved.</p>
+</footer>
+
+<script>
+function toggleMobileMenu() {
+    const navMenu = document.getElementById('navMenu');
+    const mobileToggle = document.querySelector('.mobile-menu-toggle');
+    
+    navMenu.classList.toggle('active');
+    mobileToggle.classList.toggle('active');
+}
+
+// Close mobile menu when clicking on a link
+document.querySelectorAll('.nav a').forEach(link => {
+    link.addEventListener('click', () => {
+        const navMenu = document.getElementById('navMenu');
+        const mobileToggle = document.querySelector('.mobile-menu-toggle');
+        
+        navMenu.classList.remove('active');
+        mobileToggle.classList.remove('active');
+    });
+});
+
+// Close mobile menu when clicking outside
+document.addEventListener('click', (e) => {
+    const navMenu = document.getElementById('navMenu');
+    const mobileToggle = document.querySelector('.mobile-menu-toggle');
+    const header = document.querySelector('header');
+    
+    if (!header.contains(e.target) && navMenu.classList.contains('active')) {
+        navMenu.classList.remove('active');
+        mobileToggle.classList.remove('active');
+    }
+});
+</script>
+
+</body>
+
+</html>
