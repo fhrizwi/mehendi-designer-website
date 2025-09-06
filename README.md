@@ -1,21 +1,47 @@
+<h1 align="center">✨ Mehendi Designer Website ✨</h1>
 
-##  Features
+<p align="center">
+  <i>A modern portfolio website to showcase the elegance of Mehendi (Henna) Art</i>  
+</p>
 
-- **Home Page**: Engaging landing section to welcome visitors.
-- **About**: A page to share your story and passion for Mehendi art.
-- **Services**: Showcase offerings—bridal packages, event bookings, custom designs.
-- **Designs**: Visual gallery highlighting your artistic range and style.
-- **Testimonials**: Client feedback to build credibility.
-- **Contact**: Easy-to-use form or details for inquiries and bookings.
-- **Legal Pages**: Built-in privacy policy and terms of service for transparency.
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML-5-orange?style=for-the-badge&logo=html5" />
+  <img src="https://img.shields.io/badge/CSS-3-blue?style=for-the-badge&logo=css3" />
+  <img src="https://img.shields.io/badge/Status-Completed-green?style=for-the-badge" />
+</p>
 
-##  Technologies Used
+---
 
-- HTML5 and CSS3 for clean structure and styling.
-- Simple and responsive layout, easily enhanced with frameworks like Bootstrap or Tailwind.
+## 🔗 Live Demo  
 
-##  Getting Started
+👉 [Click Here to View Deployed Website](https://mehendi-designer.pages.dev/) 
+👉 [View Website On GitHub](https://fhrizwi.github.io/mehendi-designer-website/)  
+---
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/fhrizwi/mehendi-designer-website.git
+## 🌟 Features  
+
+| 🌐 Website Section | 📖 Description |
+|---------------------|----------------|
+| 🏠 **Home** | Stunning landing page with engaging introduction |
+| 👩‍🎨 **About** | Story and journey of the Mehendi artist |
+| 💍 **Services** | Bridal Mehendi, Party/Event Mehendi, Custom Designs |
+| 🎨 **Designs** | Visual gallery showcasing artistic patterns |
+| ⭐ **Testimonials** | Client feedback to build trust |
+| 📞 **Contact** | Booking form and details |
+| 📜 **Legal Pages** | Privacy Policy & Terms of Service |
+
+---
+
+## 🛠️ Tech Stack  
+
+- ⚡ **HTML5** → Clean and semantic structure  
+- 🎨 **CSS3** → Custom styling and responsive layout  
+- 📱 **Responsive Design** → Works seamlessly on desktop & mobile  
+
+---
+
+<p align="center">✨ MADE BY <b>Faizul Haque Rizwi</b> ✨</p>
+
+---
+
+
